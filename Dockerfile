@@ -5,10 +5,10 @@
 # must update IN LOCKSTEP — refresh them with `tools/update-uv-shas.sh`
 # (or by hand from
 # https://github.com/astral-sh/uv/releases/download/<ver>/dist-manifest.json).
-ARG UV_VERSION=0.13.12
-ARG UV_SHA256_AMD64=0161ae6528adaf5e9d4520bdbe8d55f88de35a3ee6e1ec2db6da9b0358e859f1
-ARG UV_SHA256_ARM64=a7045ebd5c321a7682c7e4c0eb7e091ac5ce3596967323c5e408962197f34bfd
-ARG UV_SHA256_ARMV7=029fa66e7293dcc6bcadcb3f78c6ce126a49e5c3d5824e78321450ab67a8e501
+ARG UV_VERSION=0.13.13
+ARG UV_SHA256_AMD64=926d1122d4033fc7ff0d710d65430d98fdb2fad1fd527ee7fb78ad244910a271
+ARG UV_SHA256_ARM64=f6eab0649a3544e687ef5ecacac27130054fbbb53251f9bc97302bd10cd95fbe
+ARG UV_SHA256_ARMV7=820cbc56883c917c640178326216501ebc9c758dc2e1f8c67811433ef6a841d8
 
 # --------------------------------------------------------------------------
 # 1. builder — install the project + its locked deps into a venv at /app/.venv
