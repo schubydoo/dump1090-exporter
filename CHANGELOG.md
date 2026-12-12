@@ -7,6 +7,13 @@ documented in this file. The format follows
 automated by [Release Please](https://github.com/googleapis/release-please)
 from Conventional Commit messages on `master`.
 
+## [0.3.4](https://github.com/schubydoo/dump1090-exporter/compare/v0.3.3...v0.3.4) (2026-12-12)
+
+
+### Bug Fixes
+
+* **security:** ignore unreachable orjson advisories in OSV scan ([#229](https://github.com/schubydoo/dump1090-exporter/issues/229)) ([b7ae36a](https://github.com/schubydoo/dump1090-exporter/commit/b7ae36aeb65b8aacd9a7a43a59978c16c0c52cfc))
+
 ## [0.3.3](https://github.com/schubydoo/dump1090-exporter/compare/v0.3.2...v0.3.3) (2026-08-22)
 
 
