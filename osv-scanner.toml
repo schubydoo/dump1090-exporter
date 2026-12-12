@@ -1,0 +1,22 @@
+# OSV-Scanner ignore list. OpenSSF Scorecard reads this file for its
+# Vulnerabilities check. See https://google.github.io/osv-scanner/configuration/
+#
+# orjson is a transitive dependency: aioprometheus uses it to encode and decode
+# metric label sets. The exporter does not import orjson. No fixed orjson
+# release exists for the advisories below: 3.13.0 is the latest release and the
+# last affected one. Also, pyproject.toml pins orjson<3.12 for the musl armv7
+# image build.
+#
+# Remove each entry when a fixed orjson release exists that the image can use.
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-4403"
+reason = "Hash collisions in orjson.loads() object keys. aioprometheus only calls orjson.loads() on label-set bytes that orjson.dumps() made. The label names are fixed in the exporter source (time_period, direction), so remote input cannot choose the keys."
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-4405"
+reason = "Use-after-free in orjson.loads() on a released memoryview. aioprometheus only passes bytes objects to orjson.loads(), never a memoryview."
+
+[[IgnoredVulns]]
+id = "PYSEC-2026-4406"
+reason = "Heap buffer overflow in orjson.dumps() when it closes nested arrays. aioprometheus only calls orjson.dumps() on flat dicts of string labels. These dicts contain no arrays."
