@@ -2,6 +2,6 @@
 
 from .exporter import Dump1090Exporter
 
-__version__ = "0.3.3"
+__version__ = "0.3.4"
 
 __all__ = ["Dump1090Exporter", "__version__"]
