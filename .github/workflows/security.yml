@@ -147,7 +147,7 @@ jobs:
       - name: Set up uv
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - name: Install zizmor
-        run: uv tool install zizmor==1.33.1
+        run: uv tool install zizmor==1.34.0
       - name: Run zizmor
         run: zizmor --format sarif . > results.sarif
         env:
